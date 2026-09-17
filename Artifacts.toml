@@ -76,7 +76,7 @@ os = "macos"
 
     [[UnoUtils.download]]
     sha256 = "e009da66b717f1f55e5851a3e50bc194fd70b7013364523d7748ba4ffd704a8a"
-    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.9.18+0/UnoUtils.v2026.9.18.aarch64-apple-darwin-libgfortran5-cxx11.tar.gz"
+    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.9.19+0/UnoUtils.v2026.9.19.aarch64-apple-darwin-libgfortran5-cxx11.tar.gz"
 [[UnoUtils]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -87,17 +87,17 @@ os = "linux"
 
     [[UnoUtils.download]]
     sha256 = "8aba505ba672dfc1f34aa7ac3a52e1bc5182c8e2f3aee50002f55ad3ec252654"
-    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.9.18+0/UnoUtils.v2026.9.18.aarch64-linux-gnu-libgfortran5-cxx11.tar.gz"
+    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.9.19+0/UnoUtils.v2026.9.19.aarch64-linux-gnu-libgfortran5-cxx11.tar.gz"
 [[UnoUtils]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5ace9ef95a9080db0557d8137f5a0fbdf59224d9"
+git-tree-sha1 = "083fa759bda28fb2b5cd870b0ac7a4d8337a743b"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[UnoUtils.download]]
-    sha256 = "388de9662a5badc1ec1417f1dccf0519e45ed10d1cf5dda2991637838bd3f1b7"
-    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.9.18+0/UnoUtils.v2026.9.18.x86_64-apple-darwin-libgfortran5-cxx11.tar.gz"
+    sha256 = "e665e7fc0e8ed3f1b1199576b73f57f1ce8d2fbc4f7feeec27f661745d0db4eb"
+    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.9.19+0/UnoUtils.v2026.9.19.x86_64-apple-darwin-libgfortran5-cxx11.tar.gz"
 [[UnoUtils]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -108,14 +108,14 @@ os = "linux"
 
     [[UnoUtils.download]]
     sha256 = "702b4884410f8573fe9c3527b69286cb130dbe0c61f4b7d7762b94c069c5f80e"
-    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.9.18+0/UnoUtils.v2026.9.18.x86_64-linux-gnu-libgfortran5-cxx11.tar.gz"
+    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.9.19+0/UnoUtils.v2026.9.19.x86_64-linux-gnu-libgfortran5-cxx11.tar.gz"
 [[UnoUtils]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4eabd53e938378862526b1bd46dd8ba5ee12bb46"
+git-tree-sha1 = "f1c5261f2ee20678072a63b0f991ab9661a186b5"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[UnoUtils.download]]
-    sha256 = "509909c4fcf074857f4a1416497364371e3b9083b66f2d2a28317bd066f64446"
-    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.9.18+0/UnoUtils.v2026.9.18.x86_64-w64-mingw32-libgfortran5-cxx11.tar.gz"
+    sha256 = "fe7744e015e45f41b5f223415350809131be9cef6e181ec83ce9eb936d7c0391"
+    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.9.19+0/UnoUtils.v2026.9.19.x86_64-w64-mingw32-libgfortran5-cxx11.tar.gz"
