@@ -112,10 +112,10 @@ os = "linux"
 [[UnoUtils]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "99c2c34cbccbe79f25a460b70ff9543e4943050f"
+git-tree-sha1 = "04cb227b24432bf97ba03e345baf38916a92f5b0"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[UnoUtils.download]]
-    sha256 = "6eb8d1e708b2e2cea92825e33c8b527fc995c6f025236658710936301f8bb340"
-    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.11.12+0/UnoUtils.v2026.11.12.x86_64-w64-mingw32-libgfortran5-cxx11.tar.gz"
+    sha256 = "80b4c95f3f3fb8a869d70cbf8797bc69a3986346cc7e22bf25e043c283357a13"
+    url = "https://github.com/amontoison/UnoUtils_jll.jl/releases/download/UnoUtils-v2026.11.12+0/UnoUtils.v2026.12.16.x86_64-w64-mingw32-libgfortran5-cxx11.tar.gz"
